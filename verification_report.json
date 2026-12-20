@@ -1,0 +1,304 @@
+{
+  "report_version": 1,
+  "generated_at": "2026-12-20T20:10:19+08:00",
+  "blender_version": "5.2.3 LTS",
+  "blender_file": "C:\\Users\\11577\\Documents\\deepseek-harness\\default-workspace\\furry_professor\\furry_professor.blend",
+  "blender_file_bytes": 8114114,
+  "blender_file_sha256": "0d69347cf0aa1ae1dabbb0782dbd88559dcb26602a3abb101522234cfe1bfbe4",
+  "blender_file_saved": "2026-12-20T20:06:08+08:00",
+  "summary": {
+    "checks": 36,
+    "passed": 36,
+    "failed": 0,
+    "result": "PASS"
+  },
+  "stats": {
+    "character_meshes": 51,
+    "base_vertices": 98961,
+    "base_polygons": 100614,
+    "materials": 23,
+    "collections": {
+      "01_Body_Head": 1,
+      "02_Face": 22,
+      "03_Fur_Markings": 4,
+      "04_Arms_Feet": 6,
+      "05_Glasses": 11,
+      "06_Beret_Ears": 7
+    },
+    "dimensions_units": [
+      4.472,
+      3.982,
+      7.9
+    ],
+    "dimensions_meters": [
+      1.118,
+      0.996,
+      1.975
+    ],
+    "bbox_min": [
+      -2.236,
+      -2.152,
+      0.0
+    ],
+    "bbox_max": [
+      2.236,
+      1.83,
+      7.9
+    ]
+  },
+  "modifiers": {
+    "REMESH": 3,
+    "SMOOTH": 3,
+    "SUBSURF": 18
+  },
+  "camera_scale": 9.02,
+  "camera_names": [
+    "CAM_Front",
+    "CAM_Side_LeftProfile",
+    "CAM_Back",
+    "CAM_Beauty_ThreeQuarter"
+  ],
+  "light_rig": {
+    "BACKFILL_Softbox_RearLeft": {
+      "type": "AREA",
+      "energy": 250.0,
+      "size": 6.0
+    },
+    "FILL_Softbox_FrontRight": {
+      "type": "AREA",
+      "energy": 230.0,
+      "size": 6.5
+    },
+    "KEY_Softbox_FrontLeft": {
+      "type": "AREA",
+      "energy": 920.0,
+      "size": 5.5
+    },
+    "RIM_Softbox_Back": {
+      "type": "AREA",
+      "energy": 560.0,
+      "size": 6.0
+    },
+    "TOP_Softbox": {
+      "type": "AREA",
+      "energy": 170.0,
+      "size": 7.0
+    }
+  },
+  "renders": {
+    "furry_professor_front.png": {
+      "exists": true,
+      "bytes": 589722,
+      "dimensions": [
+        840,
+        1200
+      ]
+    },
+    "furry_professor_side.png": {
+      "exists": true,
+      "bytes": 526196,
+      "dimensions": [
+        840,
+        1200
+      ]
+    },
+    "furry_professor_back.png": {
+      "exists": true,
+      "bytes": 535206,
+      "dimensions": [
+        840,
+        1200
+      ]
+    },
+    "furry_professor_beauty.png": {
+      "exists": true,
+      "bytes": 534505,
+      "dimensions": [
+        840,
+        1200
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "file_opened_is_the_saved_project",
+      "passed": true,
+      "detail": "C:\\Users\\11577\\Documents\\deepseek-harness\\default-workspace\\furry_professor\\furry_professor.blend"
+    },
+    {
+      "name": "blend_file_exists",
+      "passed": true,
+      "detail": "C:\\Users\\11577\\Documents\\deepseek-harness\\default-workspace\\furry_professor\\furry_professor.blend"
+    },
+    {
+      "name": "character_root_collection_exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "character_mesh_count",
+      "passed": true,
+      "detail": "51 meshes"
+    },
+    {
+      "name": "character_meshes_have_materials",
+      "passed": true,
+      "detail": "all meshes have at least one material slot"
+    },
+    {
+      "name": "all_character_meshes_parented_to_root",
+      "passed": true,
+      "detail": "every FurryProfessor mesh has FurryProfessor_ROOT as its direct parent"
+    },
+    {
+      "name": "root_empty_present",
+      "passed": true,
+      "detail": "FurryProfessor_ROOT"
+    },
+    {
+      "name": "root_has_no_parent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "six_character_subcollections_present",
+      "passed": true,
+      "detail": "{'01_Body_Head': 1, '02_Face': 22, '03_Fur_Markings': 4, '04_Arms_Feet': 6, '05_Glasses': 11, '06_Beret_Ears': 7}"
+    },
+    {
+      "name": "sum_of_subcollections_matches_character_count",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "name": "four_cameras_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "three_ortho_cameras_are_ORTHO",
+      "passed": true,
+      "detail": "['ORTHO', 'ORTHO', 'ORTHO']"
+    },
+    {
+      "name": "three_ortho_cameras_share_scale",
+      "passed": true,
+      "detail": "[9.02, 9.02, 9.02]"
+    },
+    {
+      "name": "scene_default_camera_is_front",
+      "passed": true,
+      "detail": "CAM_Front"
+    },
+    {
+      "name": "beauty_camera_is_perspective",
+      "passed": true,
+      "detail": "PERSP"
+    },
+    {
+      "name": "front_camera_is_on_negative_Y",
+      "passed": true,
+      "detail": "[0.0, -30.0, 5.39]"
+    },
+    {
+      "name": "side_camera_is_on_positive_X",
+      "passed": true,
+      "detail": "[30.0, -0.12, 5.39]"
+    },
+    {
+      "name": "back_camera_is_on_positive_Y",
+      "passed": true,
+      "detail": "[0.0, 30.0, 5.39]"
+    },
+    {
+      "name": "same_canvas_settings_in_file",
+      "passed": true,
+      "detail": "840 x 1200 at 100%"
+    },
+    {
+      "name": "cycles_engine_set",
+      "passed": true,
+      "detail": "CYCLES"
+    },
+    {
+      "name": "denoise_and_adaptive_sampling_enabled",
+      "passed": true,
+      "detail": "samples=64, threshold=0.019999999552965164"
+    },
+    {
+      "name": "standard_view_transform",
+      "passed": true,
+      "detail": "Standard, exposure=0.0, gamma=1.0"
+    },
+    {
+      "name": "five_area_lights_present",
+      "passed": true,
+      "detail": "{'BACKFILL_Softbox_RearLeft': {'type': 'AREA', 'energy': 250.0, 'size': 6.0}, 'FILL_Softbox_FrontRight': {'type': 'AREA', 'energy': 230.0, 'size': 6.5}, 'KEY_Softbox_FrontLeft': {'type': 'AREA', 'energy': 920.0, 'size': 5.5}, 'RIM_Softbox_Back': {'type': 'AREA', 'energy': 560.0, 'size': 6.0}, 'TOP_Softbox': {'type': 'AREA', 'energy': 170.0, 'size': 7.0}}"
+    },
+    {
+      "name": "studio_world_present",
+      "passed": true,
+      "detail": "Studio_World"
+    },
+    {
+      "name": "no_image_texture_nodes",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_file_backed_images_in_blend",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "procedural_noise_nodes_are_used",
+      "passed": true,
+      "detail": "12 Noise Texture nodes"
+    },
+    {
+      "name": "character_bounds_are_reasonable",
+      "passed": true,
+      "detail": "{'min': [-2.236, -2.152, 0.0], 'max': [2.236, 1.83, 7.9], 'size_units': [4.472, 3.982, 7.9]}"
+    },
+    {
+      "name": "character_stands_on_ground",
+      "passed": true,
+      "detail": "min z=0.0000"
+    },
+    {
+      "name": "scene_units_are_25cm_per_unit",
+      "passed": true,
+      "detail": "scale_length=0.25; height=1.975 m"
+    },
+    {
+      "name": "base_mesh_statistics_recorded",
+      "passed": true,
+      "detail": "{'character_meshes': 51, 'base_vertices': 98961, 'base_polygons': 100614, 'materials': 23, 'collections': {'01_Body_Head': 1, '02_Face': 22, '03_Fur_Markings': 4, '04_Arms_Feet': 6, '05_Glasses': 11, '06_Beret_Ears': 7}, 'dimensions_units': [4.472, 3.982, 7.9], 'dimensions_meters': [1.118, 0.996, 1.975], 'bbox_min': [-2.236, -2.152, 0.0], 'bbox_max': [2.236, 1.83, 7.9]}"
+    },
+    {
+      "name": "subdivision_surface_and_remesh_modifiers_retained",
+      "passed": true,
+      "detail": "{'REMESH': 3, 'SMOOTH': 3, 'SUBSURF': 18}"
+    },
+    {
+      "name": "all_four_final_renders_exist_and_are_840x1200",
+      "passed": true,
+      "detail": "{'furry_professor_front.png': {'exists': True, 'bytes': 589722, 'dimensions': [840, 1200]}, 'furry_professor_side.png': {'exists': True, 'bytes': 526196, 'dimensions': [840, 1200]}, 'furry_professor_back.png': {'exists': True, 'bytes': 535206, 'dimensions': [840, 1200]}, 'furry_professor_beauty.png': {'exists': True, 'bytes': 534505, 'dimensions': [840, 1200]}}"
+    },
+    {
+      "name": "deliverable_present_overview_threeview.png",
+      "passed": true,
+      "detail": "{'bytes': 1308109, 'dimensions': [2736, 1650]}"
+    },
+    {
+      "name": "deliverable_present_comparison_reference_vs_model.png",
+      "passed": true,
+      "detail": "{'bytes': 2685704, 'dimensions': [2712, 2949]}"
+    },
+    {
+      "name": "scene_metadata_notes_present",
+      "passed": true,
+      "detail": "{'reference_image': 'reference/reference_threeview.jpg', 'model_note': 'Hand-fitted procedural geometric reconstruction from a single three-view sheet. Materials are placeholder matte colours; this is a visual fit, not a metrically exact copy.', 'scale_note': '100 reference pixels = 1 Blender unit; scene scale 0.25 m/unit; approximate total height 1.96 m.', 'views': 'Front -Y / profile from +X (faces screen-left) / Back +Y; all ORTHO'}"
+    }
+  ]
+}
